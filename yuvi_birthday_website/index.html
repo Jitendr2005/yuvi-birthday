@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff2f5">
+<title>For Yuvi ♡ — Your little birthday universe</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&family=Sacramento&display=swap');
+:root{--pink:#f4a8bd;--rose:#c85f82;--ink:#49323d;--cream:#fff8f5;--lilac:#e9dff6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}.serif{font-family:'Playfair Display',serif}.script{font-family:'Sacramento',cursive}
+#hearts{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}.heart{position:absolute;bottom:-30px;animation:floatUp linear forwards;opacity:.75;color:#e88da9}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+nav{position:fixed;z-index:10;top:14px;left:50%;transform:translateX(-50%);background:#ffffffd9;backdrop-filter:blur(12px);border:1px solid #f5dce5;border-radius:99px;padding:9px 17px;display:flex;gap:17px;box-shadow:0 8px 30px #75445412}
+nav a{font-size:12px;color:#825266;text-decoration:none;font-weight:700}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:95px 22px 60px;position:relative;background:radial-gradient(circle at 15% 20%,#ffe2eb 0,transparent 28%),radial-gradient(circle at 90% 75%,#e9ddf8 0,transparent 28%),linear-gradient(135deg,#fff8f5,#fff0f5)}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;font-size:11px;color:#a75d79;font-weight:700}
+.hero h1{font:700 clamp(64px,13vw,130px)/.95 'Playfair Display',serif;margin:18px 0;color:#743f58}.hero h1 em{color:#d77d9d}
+.hero p{max-width:540px;margin:20px auto;color:#795b69;line-height:1.8;font-size:15px}
+.pill{background:#9d5272;color:white;padding:14px 24px;border-radius:99px;box-shadow:0 9px 22px #a85d7d35;transition:.25s}.pill:hover{transform:translateY(-3px);background:#7e3e5d}
+.hero-photo{width:min(245px,58vw);height:245px;border-radius:50%;object-fit:cover;border:9px solid white;box-shadow:0 18px 50px #9c5c7730;margin:25px auto 8px}
+.sparkle{position:absolute;font-size:28px;animation:bob 3s ease-in-out infinite}.s1{top:24%;left:12%}.s2{right:12%;top:31%;animation-delay:1s}.s3{bottom:16%;left:18%;animation-delay:1.5s}@keyframes bob{50%{transform:translateY(-13px) rotate(15deg)}}
+section{padding:85px 20px;max-width:1100px;margin:auto}.section-head{text-align:center;margin-bottom:35px}.section-head .script{font-size:38px;color:#c36d8b}.section-head h2{font:700 clamp(32px,5vw,48px) 'Playfair Display',serif;margin:4px 0 10px}.section-head p{color:#8a6b78;line-height:1.7}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.photo{background:white;padding:8px 8px 28px;border-radius:5px;box-shadow:0 8px 25px #6e405010;transform:rotate(var(--r));transition:.3s;cursor:pointer}.photo:hover{transform:rotate(0) scale(1.04);z-index:2}.photo img{width:100%;height:230px;object-fit:cover;border-radius:3px}.photo span{display:block;text-align:center;font:18px 'Sacramento',cursive;color:#986078;padding-top:8px}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.note{padding:25px;border-radius:20px;background:white;border:1px solid #f4dce5;box-shadow:0 10px 28px #8b4e6410;min-height:180px}.note .emoji{font-size:27px}.note h3{font:600 22px 'Playfair Display',serif;margin:10px 0}.note p{font-size:14px;line-height:1.8;color:#806675;margin:0}
+.letter-wrap{background:linear-gradient(140deg,#fce4ec,#f2eafa);border-radius:30px;padding:clamp(25px,6vw,60px);max-width:780px;margin:auto;box-shadow:0 18px 45px #8e5a7014}.letter{background:#fffdfb;padding:clamp(22px,5vw,45px);border-radius:5px;box-shadow:0 8px 25px #6e405012;line-height:1.95;color:#705463}.letter .script{font-size:36px;color:#bd6886}
+.quiz{max-width:700px;margin:auto;background:white;border:1px solid #f2dce5;border-radius:24px;padding:clamp(22px,5vw,40px);box-shadow:0 15px 40px #8b4e6410}.qtop{font-size:11px;letter-spacing:2px;color:#b46b87;font-weight:700}.quiz h3{font:600 27px 'Playfair Display',serif;margin:12px 0 22px}.answers{display:grid;gap:10px}.answer{background:#fff5f8;border:1px solid #f4dce5;color:#765065;border-radius:13px;padding:13px;text-align:left;transition:.2s}.answer:hover{background:#f8e2eb;transform:translateX(4px)}.feedback{min-height:48px;margin:18px 0 0;color:#a14f70;font-weight:600;line-height:1.6}.quiz-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px}.small{font-size:12px;color:#9b7d8a}
+.final{text-align:center;background:#fff0f5;border-radius:30px;padding:55px 20px}.final h2{font:700 clamp(36px,7vw,65px) 'Playfair Display',serif;color:#81465f;margin:10px}.final .script{font-size:44px;color:#c66d8c}.footer{text-align:center;padding:35px 15px;color:#a17e8d;font-size:12px}
+.sound{position:fixed;bottom:18px;right:18px;z-index:20;border-radius:99px;background:#fff;color:#92516d;padding:12px 16px;border:1px solid #f0d5df;box-shadow:0 6px 25px #6d405022;font-size:12px;font-weight:700}
+#lightbox{display:none;position:fixed;inset:0;background:#24151ddd;z-index:30;align-items:center;justify-content:center;padding:20px}#lightbox img{max-width:92vw;max-height:88vh;border-radius:12px;box-shadow:0 15px 60px #0008}#lightbox.show{display:flex}
+@media(max-width:760px){nav{gap:10px;padding:9px 12px;max-width:95vw}nav a{font-size:10px}.gallery{grid-template-columns:repeat(2,1fr)}.photo img{height:210px}.notes{grid-template-columns:1fr}.hero-photo{height:215px;width:215px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<div id="hearts"></div>
+<nav><a href="#memories">MEMORIES</a><a href="#notes">LOVE NOTES</a><a href="#quiz">QUIZ</a><a href="#letter">LETTER</a></nav>
+<header class="hero">
+<div class="sparkle s1">✧</div><div class="sparkle s2">♡</div><div class="sparkle s3">✦</div>
+<div>
+<div class="eyebrow">A tiny website for a very special human</div>
+<h1>Happy Birthday,<br><em>Yuvi!</em></h1>
+<p>Today the world gets to celebrate you. And I get another reason to tell you how wonderful you are. This little corner of the internet is all yours, bacha. ♡</p>
+<img class="hero-photo" id="heroPhoto" alt="Yuvi smiling">
+<div><button class="pill" onclick="document.querySelector('#memories').scrollIntoView({behavior:'smooth'})">Open your little surprise ↓</button></div>
+</div></header>
+<section id="memories">
+<div class="section-head"><div class="script">little snapshots, big feelings</div><h2>A gallery of you being you</h2><p>Every picture holds a version of you I hope you always remember: lovely, bright, and completely your own.</p></div>
+<div class="gallery" id="gallery"></div>
+</section>
+<section id="notes">
+<div class="section-head"><div class="script">please read these slowly</div><h2>Things I hope you never forget</h2><p>Not just birthday compliments. These are reminders for ordinary days too.</p></div>
+<div class="notes">
+<article class="note"><div class="emoji">🌷</div><h3>You are enough</h3><p>You don't have to be perfect, productive, cheerful, or strong every single day to deserve love and respect. You are worthy exactly as you are.</p></article>
+<article class="note"><div class="emoji">✨</div><h3>Your strength is real</h3><p>Look at how much you have made it through, how much you keep learning, and how you still find reasons to smile. Give yourself credit, Yuvi.</p></article>
+<article class="note"><div class="emoji">🦋</div><h3>Be proud of your growth</h3><p>You are allowed to outgrow old versions of yourself. Every small step counts, even the ones nobody else notices.</p></article>
+<article class="note"><div class="emoji">☀️</div><h3>Your smile is yours</h3><p>Never feel that you need to hide your joy or make yourself smaller. The world deserves to see you happy, confident, and unapologetically you.</p></article>
+<article class="note"><div class="emoji">💗</div><h3>You deserve gentleness</h3><p>Speak to yourself with the same kindness you offer people you care about. You deserve patience, reassurance, and peaceful days.</p></article>
+<article class="note"><div class="emoji">🌟</div><h3>Your dreams matter</h3><p>Keep choosing the things that make your eyes light up. I hope you chase big dreams without ever doubting that you belong in those rooms.</p></article>
+</div></section>
+<section id="quiz">
+<div class="section-head"><div class="script">a very important investigation</div><h2>Yuvi's birthday mini-quiz</h2><p>There are no wrong answers. The correct answer is whichever one makes you smile.</p></div>
+<div class="quiz"><div class="qtop" id="qcount">QUESTION 1 OF 5</div><h3 id="question">Pick your ideal birthday mood:</h3><div class="answers" id="answers"></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="quiz-actions"><span class="small" id="progress">Choose the answer that feels most like you ♡</span><button class="pill" id="next" style="display:none" onclick="nextQ()">Next question →</button></div></div>
+</section>
+<section id="letter">
+<div class="section-head"><div class="script">from my heart to yours</div><h2>A little birthday letter</h2></div>
+<div class="letter-wrap"><div class="letter">
+<div class="script">My dearest Yuvi,</div>
+<p>Happy birthday, bacha. I hope this new year of your life brings you the kind of happiness that feels calm, safe, and real. I hope you get to see yourself the way the people who love you see you — someone with a beautiful heart, a lovely smile, and so much potential.</p>
+<p>Please don't be too hard on yourself. You don't need to have everything figured out. Take your time, make mistakes, learn, laugh loudly, take pretty pictures, try new things, and keep becoming the person you want to be. I hope you celebrate your wins, including the tiny ones, because they matter too.</p>
+<p>And whenever life feels a little heavy, come back to these words: you are capable, you are lovable, you are important, and you have so many beautiful things ahead of you. I am cheering for you — today and on all the ordinary days after today.</p>
+<p>Keep that smile, keep that spark, and never stop being wonderfully you.</p>
+<div class="script">With all my love, always ♡</div>
+</div></div>
+</section>
+<section><div class="final"><div class="script">one last thing...</div><h2>Make a wish, birthday girl! 🎂</h2><p style="color:#896879;line-height:1.8">Close your eyes, take a deep breath, and wish for something that is just for you.</p><button class="pill" onclick="wish()">I made my wish ✨</button><p id="wishmsg" class="script" style="font-size:30px;color:#b65e80;min-height:40px"></p></div></section>
+<footer class="footer">Made with a whole lot of love, just for Yuvi · Happy Birthday ♡</footer>
+<button class="sound" id="soundBtn" onclick="toggleSound()">♫ Play little music</button>
+<div id="lightbox" onclick="this.classList.remove('show')"><img alt="Yuvi memory"></div>
+<script>
+const pics = ["yuvi-01.webp", "yuvi-02.webp", "yuvi-03.webp", "yuvi-04.webp", "yuvi-05.webp", "yuvi-06.webp", "yuvi-07.webp", "yuvi-08.webp", "yuvi-09.webp", "yuvi-10.webp", "yuvi-11.webp", "yuvi-12.webp", "yuvi-13.webp", "yuvi-14.jpg", "yuvi-15.webp"];
+const captions = ["your sunshine smile ☀️","main character energy ✨","a little adventure 🌿","pretty in every frame ♡","softest kind of magic","a whole mood 💗","the glow is real","beautiful, inside and out","just being lovely","a favourite kind of view","grace in every detail","you, being you","a memory to keep","my favourite person","always worth celebrating"];
+const gallery=document.getElementById('gallery');
+pics.forEach((p,i)=>{const d=document.createElement('div');d.className='photo';d.style.setProperty('--r',`${[-2,1.5,-1,2][i%4]}deg`);d.innerHTML=`<img src="images/${p}" loading="lazy" alt="Yuvi memory ${i+1}"><span>${captions[i%captions.length]}</span>`;d.querySelector('img').onclick=()=>{const lb=document.getElementById('lightbox');lb.querySelector('img').src=`images/${p}`;lb.classList.add('show')};gallery.appendChild(d)});
+document.getElementById('heroPhoto').src='images/'+pics[0];
+const qs=[
+["Pick your ideal birthday mood:",["A cosy day with my favourite people 🧸","A spontaneous little adventure 🌿","Dressing up and feeling like a star ✨","All of the above, obviously 💅"],"Honestly, you deserve every version of a perfect day. ♡"],
+["What should this year bring you most?",["Confidence in myself 🌷","Big wins and new adventures 🚀","Peace, love, and good health ☀️","A little bit of everything 💗"],"May this year give you more reasons to be proud of yourself."],
+["Choose your personal superpower:",["Making people feel loved 💞","Bouncing back stronger 🦋","Finding beauty in little things 🌼","Being effortlessly iconic 😌"],"You already carry more magic than you realise."],
+["A note to future Yuvi. What should she remember?",["I can do hard things.","I deserve good things.","I am growing at my own pace.","I am proud of who I am becoming."],"Save that answer somewhere in your heart. Read it whenever you need it."],
+["Final question: how loved are you?",["A little bit","A lot","More than all the stars","This website is not enough to measure it 🥹"],"Correct. The answer is: endlessly, in all the ways that count. ♡"]
+];let qi=0;
+function renderQ(){let q=qs[qi];document.getElementById('qcount').textContent=`QUESTION ${qi+1} OF ${qs.length}`;document.getElementById('question').textContent=q[0];document.getElementById('answers').innerHTML='';q[1].forEach(a=>{let b=document.createElement('button');b.className='answer';b.textContent=a;b.onclick=()=>{document.querySelectorAll('.answer').forEach(x=>x.disabled=true);document.getElementById('feedback').textContent=q[2];document.getElementById('next').style.display='inline-block';document.getElementById('progress').textContent='A very Yuvi answer. ♡';chime()};document.getElementById('answers').appendChild(b)});document.getElementById('feedback').textContent='';document.getElementById('next').style.display='none';document.getElementById('progress').textContent='Choose the answer that feels most like you ♡'}
+function nextQ(){qi++;if(qi>=qs.length){document.getElementById('qcount').textContent='QUIZ COMPLETE ♡';document.getElementById('question').textContent='You passed with 100% Yuvi energy!';document.getElementById('answers').innerHTML='<p style="line-height:1.8;color:#806675">Your prize: permission to celebrate yourself today, tomorrow, and every day. Go be your wonderful self. 🎀</p>';document.getElementById('feedback').textContent='';document.getElementById('next').style.display='none';return}renderQ()}
+renderQ();
+function wish(){document.getElementById('wishmsg').textContent='May it find its way to you. ✨';burst(35);chime()}
+function burst(n=12){for(let i=0;i<n;i++){let e=document.createElement('span');e.className='heart';e.textContent=['♥','♡','✦','✧'][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+'vw';e.style.fontSize=(14+Math.random()*24)+'px';e.style.animationDuration=(4+Math.random()*4)+'s';document.getElementById('hearts').appendChild(e);setTimeout(()=>e.remove(),8500)}}
+setInterval(()=>{if(Math.random()>.45)burst(1)},1900);
+let audioCtx=null, musicTimer=null, musicOn=false, noteIndex=0;
+const melody=[523.25,659.25,783.99,659.25,587.33,698.46,880,698.46,523.25,587.33,659.25,523.25];
+function tone(freq,dur=.32,vol=.035){if(!audioCtx)return;let o=audioCtx.createOscillator(),g=audioCtx.createGain();o.type='sine';o.frequency.value=freq;g.gain.setValueAtTime(.0001,audioCtx.currentTime);g.gain.exponentialRampToValueAtTime(vol,audioCtx.currentTime+.04);g.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+dur);o.connect(g);g.connect(audioCtx.destination);o.start();o.stop(audioCtx.currentTime+dur+.03)}
+function chime(){try{if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();tone(659,.22);setTimeout(()=>tone(784,.28),110);setTimeout(()=>tone(1046,.4),230)}catch(e){}}
+function toggleSound(){try{if(!audioCtx)audioCtx=new(window.AudioContext||window.webkitAudioContext)();if(audioCtx.state==='suspended')audioCtx.resume();musicOn=!musicOn;document.getElementById('soundBtn').textContent=musicOn?'♫ Pause little music':'♫ Play little music';if(musicOn){tone(523,.35);musicTimer=setInterval(()=>{tone(melody[noteIndex%melody.length],.48,.022);noteIndex++},520)}else{clearInterval(musicTimer)}}catch(e){document.getElementById('soundBtn').textContent='Sound unavailable'}}
+</script></body></html>
